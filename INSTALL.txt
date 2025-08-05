@@ -1,0 +1,30 @@
+INSTALAÇÃO RÁPIDA - BI Dashboard Backend
+==========================================
+
+1. Extraia este arquivo ZIP em um diretório de sua escolha
+
+2. Abra o terminal/prompt de comando e navegue até o diretório:
+   cd bi-backend
+
+3. Crie um ambiente virtual Python:
+   python -m venv venv
+
+4. Ative o ambiente virtual:
+   - Windows: venv\Scripts\activate
+   - Linux/Mac: source venv/bin/activate
+
+5. Instale as dependências:
+   pip install -r requirements.txt
+
+6. Execute o servidor:
+   python src/main.py
+
+7. O servidor estará disponível em: http://localhost:5000
+
+IMPORTANTE: 
+- Certifique-se de que o Python 3.11+ está instalado
+- O frontend está implantado em: https://snukzvwn.manus.space
+- Para conectar o frontend ao seu backend local, configure a variável de ambiente REACT_APP_API_URL
+
+Para mais detalhes, consulte o arquivo README.md
+
